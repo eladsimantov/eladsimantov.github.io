@@ -240,3 +240,18 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
 .eq { font: 500 .85rem/1.5 var(--mono); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; color: var(--ink); overflow-x: auto; white-space: nowrap; }
 .study > * { min-width: 0; }
 @media (max-width: 860px) { .study { grid-template-columns: minmax(0, 1fr); padding: 18px; } .study img { width: 100%; max-width: 360px; margin: 0 auto; } }
+
+/* ---------- lab video (research) ---------- */
+.side-stack { display: grid; gap: 18px; }
+.video-figure { padding: 10px; }
+.video-wrap { position: relative; border-radius: 10px; overflow: hidden; background: #111; }
+.video-wrap video { display: block; width: 100%; height: auto; aspect-ratio: 4/5; object-fit: cover; }
+.live-tag { position: absolute; left: 12px; top: 12px; font: 600 .7rem/1 var(--mono); letter-spacing: .06em; text-transform: uppercase;
+  color: #fff; background: rgba(0,0,0,.55); padding: 6px 9px 6px 22px; border-radius: 999px; backdrop-filter: blur(4px); }
+.live-tag::before { content: ""; position: absolute; left: 9px; top: 50%; width: 7px; height: 7px; margin-top: -3.5px; border-radius: 50%; background: #f05a28; animation: pulse 1.6s infinite; }
+@keyframes pulse { 50% { opacity: .35; } }
+.vid-btn { position: absolute; right: 10px; bottom: 10px; width: 34px; height: 34px; border: 0; border-radius: 50%; cursor: pointer;
+  background: rgba(0,0,0,.55); color: #fff; font-size: .7rem; letter-spacing: -1px; backdrop-filter: blur(4px); }
+.vid-btn:hover { background: rgba(0,0,0,.75); }
+.video-figure figcaption { padding: 0 6px 4px; }
+@media (prefers-reduced-motion: reduce) { .live-tag::before { animation: none; } }

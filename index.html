@@ -70,7 +70,7 @@
     <div>
       <div class="eyebrow">PhD · Mechanical Engineering · Technion</div>
       <h1>Elad Siman Tov</h1>
-      <p class="role">I make powered prosthetic legs coordinate like human legs.</p>
+      <p class="role">I make powered prosthetic legs coordinate their joints like human legs.</p>
       <p class="lede">
         I'm a PhD student in Dr.&nbsp;Nili&nbsp;E.&nbsp;Krausz's
         <a href="https://enabletechnion.com/">Neurorobotics and Bionic Limbs Lab (eNaBLe)</a> at the Technion.
@@ -100,11 +100,11 @@
     <ul class="news">
       <li>
         <span class="when now">Now</span>
-        <div>Launching a new <a href="#robots">quadruped-control lab on the Unitree Go2 EDU</a> for the Advanced Robotics Lab course. Students write low-level joint controllers that make the robot shake hands, check them in MuJoCo, and then deploy them on the real robot.</div>
+        <div>New preprint: <a href="https://arxiv.org/abs/2612.03997">“De-Bypassing Inverse Dynamics for Transfemoral Amputee Gait Prediction: A Pilot Study”</a> (under review at IEEE ICORR 2027).</div>
       </li>
       <li>
-        <time datetime="2026-12">Dec 2026</time>
-        <div>New preprint: <a href="https://arxiv.org/abs/2612.03997">“De-Bypassing Inverse Dynamics for Transfemoral Amputee Gait Prediction: A Pilot Study”</a> (under review at IEEE ICORR 2027).</div>
+        <time datetime="2026-11">Nov 2026</time>
+        <div>Launching a new <a href="#robots">quadruped-control lab on the Unitree Go2 EDU</a> for the Advanced Robotics Lab course. Students write low-level joint controllers that make the robot shake hands, check them in MuJoCo, and then deploy them on the real robot.</div>
       </li>
       <li>
         <time datetime="2026-08">Aug 2026</time>
@@ -159,11 +159,23 @@
           I'm developing methods that use the extended law directly in the controller of a powered prosthesis.</li>
       </ol>
     </div>
+    <div class="side-stack">
+    <figure class="figure video-figure">
+      <div class="video-wrap">
+        <video id="lab-video" src="assets/video/osl-bypass-walking.mp4" poster="assets/video/osl-bypass-walking-poster.jpg"
+               width="480" height="600" muted loop playsinline autoplay preload="metadata"
+               aria-label="Elad walking on a treadmill wearing a bypass adapter with the Open Source Leg: a powered knee and a passive foot"></video>
+        <span class="live-tag">In the lab</span>
+        <button class="vid-btn" type="button" aria-label="Pause video" aria-pressed="false">❚❚</button>
+      </div>
+      <figcaption>Testing prosthesis controllers in the lab: walking on a bypass with the <a href="https://opensourceleg.org/">Open Source Leg</a>, a powered knee with a passive Ottobock Triton LP foot.</figcaption>
+    </figure>
     <figure class="figure">
       <img class="diagram" src="assets/img/research/joint-vs-elevation.jpg" width="800" height="734" loading="lazy"
            alt="Two walking figures. Left: hip, knee and ankle joint angles in relative frames. Right: thigh, shank and foot elevation angles in the global frame.">
       <figcaption>Joint angles are measured between segments. Elevation angles are measured from the vertical. ISC lives in elevation space. Figure from <a href="https://github.com/eladsimantov/ISC3d">ISC3d</a>.</figcaption>
     </figure>
+    </div>
   </div>
   <div class="wrap">
     <div class="study">
@@ -401,6 +413,17 @@
     });
   }, { rootMargin: '-45% 0px -50% 0px' });
   Object.keys(byId).forEach(id => { const s = document.getElementById(id); if (s) io.observe(s); });
+  // Lab video: pause/play button; respect reduced-motion; pause when off screen.
+  const vid = document.getElementById('lab-video');
+  if (vid) {
+    const btn = document.querySelector('.vid-btn');
+    const sync = () => { const p = vid.paused; btn.textContent = p ? '▶' : '❚❚'; btn.setAttribute('aria-label', p ? 'Play video' : 'Pause video'); btn.setAttribute('aria-pressed', String(p)); };
+    let userPaused = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (userPaused) vid.removeAttribute('autoplay'), vid.pause();
+    btn.addEventListener('click', () => { if (vid.paused) { userPaused = false; vid.play(); } else { userPaused = true; vid.pause(); } });
+    vid.addEventListener('play', sync); vid.addEventListener('pause', sync); sync();
+    new IntersectionObserver(([e]) => { if (e.isIntersecting && !userPaused) vid.play().catch(() => {}); else if (!e.isIntersecting) vid.pause(); }, { threshold: .2 }).observe(vid);
+  }
 </script>
 </body>
 </html>
