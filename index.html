@@ -1,5 +1,406 @@
----
-layout: home
-title: Hi, I'm Elad
-subtitle: M.Sc. Mechanical Engineering Student, focusing on Control of Powered Prostheses.
----
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Elad Siman Tov | Powered Prosthetics, Control &amp; Robotics</title>
+  <meta name="description" content="Elad Siman Tov is a PhD student in Mechanical Engineering at the Technion (eNaBLe Lab), working on intersegmental coordination and the control of powered lower-limb prostheses.">
+  <meta name="author" content="Elad Siman Tov">
+  <link rel="canonical" href="https://eladsimantov.github.io/">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Elad Siman Tov">
+  <meta property="og:description" content="PhD student at the Technion: intersegmental coordination, powered prosthesis control and legged robots.">
+  <meta property="og:url" content="https://eladsimantov.github.io/">
+  <meta property="og:image" content="https://eladsimantov.github.io/assets/img/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Elad Siman Tov",
+    "url": "https://eladsimantov.github.io/",
+    "image": "https://eladsimantov.github.io/assets/img/elad-lake-ohara.jpg",
+    "jobTitle": "PhD student, Mechanical Engineering",
+    "affiliation": { "@type": "CollegeOrUniversity", "name": "Technion – Israel Institute of Technology" },
+    "sameAs": [
+      "https://github.com/eladsimantov",
+      "https://www.linkedin.com/in/elad-siman-tov/",
+      "https://scholar.google.com/citations?user=LD-2bi8AAAAJ",
+      "https://orcid.org/0009-0009-9538-1320"
+    ]
+  }
+  </script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M2 5.5A1.5 1.5 0 0 1 3.5 4h17A1.5 1.5 0 0 1 22 5.5v13a1.5 1.5 0 0 1-1.5 1.5h-17A1.5 1.5 0 0 1 2 18.5v-13zm2.2.5 7.8 6.1L19.8 6H4.2zM20 7.6l-7.4 5.8a1 1 0 0 1-1.2 0L4 7.6V18h16V7.6z"/></symbol>
+  <symbol id="i-gh" viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.68.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></symbol>
+  <symbol id="i-in" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></symbol>
+  <symbol id="i-gs" viewBox="0 0 24 24"><path d="M12 2 1 9l11 7 9-5.73V17h2V9L12 2zm-6 11.4V17c0 1.66 2.69 3 6 3s6-1.34 6-3v-3.6l-6 3.82-6-3.82z"/></symbol>
+  <symbol id="i-orcid" viewBox="0 0 24 24"><path d="M12 0a12 12 0 1 0 0 24 12 12 0 0 0 0-24zM7.4 5.2a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2zM6.5 8.9h1.8v9.4H6.5V8.9zm3.8 0h4.1c3.6 0 5.2 2.6 5.2 4.7 0 2.3-1.8 4.7-5.2 4.7h-4.1V8.9zm1.8 1.6v6.2h2.1c2.6 0 3.4-1.8 3.4-3.1 0-1.5-1-3.1-3.4-3.1h-2.1z"/></symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top">Elad Siman Tov</a>
+    <ul>
+      <li><a class="l" href="#news">News</a></li>
+      <li><a class="l" href="#research">Research</a></li>
+      <li><a class="l" href="#publications">Publications</a></li>
+      <li><a class="l" href="#robots">Go2 Lab</a></li>
+      <li><a class="l" href="#projects">Projects</a></li>
+      <li><a class="l" href="#experience">Experience</a></li>
+      <li><a class="l" href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">PhD · Mechanical Engineering · Technion</div>
+      <h1>Elad Siman Tov</h1>
+      <p class="role">I make powered prosthetic legs coordinate like human legs.</p>
+      <p class="lede">
+        I'm a PhD student in Dr.&nbsp;Nili&nbsp;E.&nbsp;Krausz's
+        <a href="https://enabletechnion.com/">Neurorobotics and Bionic Limbs Lab (eNaBLe)</a> at the Technion.
+        My work brings together robotics, control theory and human motor control. I build on the
+        <em>law of intersegmental coordination</em> to design better controllers for powered lower-limb prostheses.
+        I'm also building the Technion's new quadruped-control teaching lab on the Unitree&nbsp;Go2.
+      </p>
+      <div class="links">
+        <a class="btn primary" href="mailto:contact@elad.simplelogin.com"><svg><use href="#i-mail"/></svg>Email</a>
+        <a class="btn" href="https://scholar.google.com/citations?user=LD-2bi8AAAAJ"><svg><use href="#i-gs"/></svg>Scholar</a>
+        <a class="btn" href="https://github.com/eladsimantov"><svg><use href="#i-gh"/></svg>GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/elad-siman-tov/"><svg><use href="#i-in"/></svg>LinkedIn</a>
+        <a class="btn" href="https://orcid.org/0009-0009-9538-1320"><svg><use href="#i-orcid"/></svg>ORCID</a>
+      </div>
+    </div>
+    <figure class="hero-photo">
+      <img class="portrait" src="assets/img/elad-lake-ohara.jpg" width="800" height="1000" alt="Elad crouching on a rock in a turquoise alpine lake below rocky peaks">
+      <figcaption>Lake O'Hara, Canadian Rockies · 2026</figcaption>
+    </figure>
+  </div>
+</header>
+
+<!-- ============ NEWS ============ -->
+<section class="block" id="news">
+  <div class="wrap">
+    <div class="section-head"><h2>News</h2></div>
+    <ul class="news">
+      <li>
+        <span class="when now">Now</span>
+        <div>Launching a new <a href="#robots">quadruped-control lab on the Unitree Go2 EDU</a> for the Advanced Robotics Lab course. Students write low-level joint controllers that make the robot shake hands, check them in MuJoCo, and then deploy them on the real robot.</div>
+      </li>
+      <li>
+        <time datetime="2026-12">Dec 2026</time>
+        <div>New preprint: <a href="https://arxiv.org/abs/2612.03997">“De-Bypassing Inverse Dynamics for Transfemoral Amputee Gait Prediction: A Pilot Study”</a> (under review at IEEE ICORR 2027).</div>
+      </li>
+      <li>
+        <time datetime="2026-08">Aug 2026</time>
+        <div>Oral presentation of my first paper at <strong>IEEE BioRob 2026</strong> in Edmonton, and the <span class="tag">Award</span> <strong>Best Spotlight Talk</strong> at the locomotion neuromechanics workshop. <a href="news/2026-canada-wcb-biorob.html">Read more →</a></div>
+      </li>
+      <li>
+        <time datetime="2026-07">Jul 2026</time>
+        <div>Presented the ISC3d toolbox at the <strong>World Congress of Biomechanics</strong> (Vancouver) and gave a talk in the Three Minute Thesis (3MT) competition. <a href="news/2026-canada-wcb-biorob.html">Read more →</a></div>
+      </li>
+      <li>
+        <time datetime="2026-01">Jan 2026</time>
+        <div>Released <a href="https://www.mathworks.com/matlabcentral/fileexchange/182726-isc3d">ISC3d</a>, an open MATLAB toolbox for 3D intersegmental coordination analysis.</div>
+      </li>
+      <li>
+        <time datetime="2025-04">Apr 2025</time>
+        <div>Poster at the Technion Mechanical Engineering poster session: “Altered Kinematic Coordination in Above-Knee Amputees.” <a href="assets/files/poster-altered-kinematics-2025.pdf">Poster</a> · <a href="assets/files/abstract-altered-kinematics-2025.pdf">Abstract</a></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ RESEARCH ============ -->
+<section class="block" id="research">
+  <div class="wrap">
+    <h2>Research</h2>
+    <figure class="figure wide-figure">
+      <img src="assets/img/research/3mt-slide.jpg" width="1600" height="900" loading="lazy"
+           alt="Slide: on the left, current prosthetic control tracks separate knee and ankle trajectories. An arrow points right to intersegmental-coordination-driven control, shown as kinematic and extended kinetic coordination loops lying on planes.">
+      <figcaption>My PhD in one slide, from my Three Minute Thesis talk at WCB 2026. Today's prostheses control each joint on its own. I want to control them through the coordination of the whole leg, in both kinematics and kinetics. Figures adapted from original web imagery, © Össur.</figcaption>
+    </figure>
+  </div>
+  <div class="wrap two">
+    <div>
+      <p>
+        People with an above-knee amputation use much more energy to walk than other people.
+        Today's powered prostheses can track a joint trajectory or an impedance model well. They can still walk
+        <em>out of step</em> with the rest of the body.
+      </p>
+      <p>
+        For about 30 years, studies of human walking have reported that the elevation angles of the thigh, shank and foot
+        covary on a plane. This is the <strong>law of intersegmental coordination (ISC)</strong>. It has rarely been studied in
+        amputee gait, and almost never used for control. My PhD asks how to make a prosthesis restore that coordination.
+      </p>
+      <ol class="pillars">
+        <li><strong>Tools for 3D coordination analysis</strong>
+          ISC3d converts standard anatomical joint angles into 3D elevation angles. Coordination can then be analysed
+          on any gait dataset, including published ones, with no need for raw marker data.</li>
+        <li><strong>From kinematics to kinetics</strong>
+          With an elevation-angle Jacobian, joint torques map to <em>Elevation Space Moments</em>. Able-bodied gait shows
+          moment-based coordination that is missing in amputee gait.</li>
+        <li><strong>Coordination-based prosthesis control</strong>
+          I'm developing methods that use the extended law directly in the controller of a powered prosthesis.</li>
+      </ol>
+    </div>
+    <figure class="figure">
+      <img class="diagram" src="assets/img/research/joint-vs-elevation.jpg" width="800" height="734" loading="lazy"
+           alt="Two walking figures. Left: hip, knee and ankle joint angles in relative frames. Right: thigh, shank and foot elevation angles in the global frame.">
+      <figcaption>Joint angles are measured between segments. Elevation angles are measured from the vertical. ISC lives in elevation space. Figure from <a href="https://github.com/eladsimantov/ISC3d">ISC3d</a>.</figcaption>
+    </figure>
+  </div>
+  <div class="wrap">
+    <div class="study">
+      <img src="assets/img/research/debypass-fig1.png" width="860" height="800" loading="lazy"
+           alt="Sagittal-plane model of an able-bodied person walking on a bypass prosthesis, with the bent intact leg strapped to the bypass frame, its mass and inertia, segment elevation angles and the ground reaction force">
+      <div>
+        <span class="meta" style="font:500 .75rem/1 var(--mono);color:var(--accent);text-transform:uppercase;letter-spacing:.05em">New preprint · Dec 2026</span>
+        <h3 style="margin-top:8px">De-Bypassing: what does bypass testing really tell us about amputees?</h3>
+        <p>
+          Almost every prosthetics lab tests new legs on <em>bypass sockets</em>, worn by able-bodied people. But the intact leg
+          strapped to the bypass adds mass and inertia, so it isn't clear how those results carry over to amputees.
+          We model and remove the bypass masses to bring bypass gait closer to transfemoral amputee gait.
+        </p>
+        <a class="chip" href="https://arxiv.org/abs/2612.03997">arXiv:2612.03997</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PUBLICATIONS ============ -->
+<section class="block" id="publications">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Publications &amp; Software</h2>
+      <a class="muted" href="https://scholar.google.com/citations?user=LD-2bi8AAAAJ">Google Scholar →</a>
+    </div>
+    <ul class="pubs">
+      <li class="pub">
+        <div class="title">Extending the Law of Intersegmental Coordination: Implications for Powered Prosthetic Controls</div>
+        <div class="authors"><span class="me">E. Siman Tov</span> and N. E. Krausz</div>
+        <div class="venue">2026 11th IEEE RAS/EMBS International Conference on Biomedical Robotics and Biomechatronics (BioRob), pp. 428–435 <span class="tag">Oral</span></div>
+        <div class="actions">
+          <a class="chip" href="https://doi.org/10.1109/BioRob66782.2026.11680996">DOI</a>
+          <a class="chip" href="news/2026-canada-wcb-biorob.html">Talk</a>
+        </div>
+      </li>
+      <li class="pub">
+        <div class="title">De-Bypassing Inverse Dynamics for Transfemoral Amputee Gait Prediction: A Pilot Study</div>
+        <div class="authors">S. Nitecki*, <span class="me">E. Siman Tov</span>*, M. Dahmosh*, and N. E. Krausz <span class="muted">(*equal contribution)</span></div>
+        <div class="venue">arXiv:2612.03997, 2026. Under review at IEEE ICORR 2027</div>
+        <div class="actions"><a class="chip" href="https://arxiv.org/abs/2612.03997">arXiv</a></div>
+      </li>
+      <li class="pub">
+        <div class="title">ISC3d: A Toolbox for Extended Intersegmental Coordination Analysis</div>
+        <div class="authors"><span class="me">E. Siman Tov</span></div>
+        <div class="venue">MATLAB Central File Exchange, 2026. Open-source software</div>
+        <div class="actions">
+          <a class="chip" href="https://www.mathworks.com/matlabcentral/fileexchange/182726-isc3d">File Exchange</a>
+          <a class="chip" href="https://github.com/eladsimantov/ISC3d">GitHub</a>
+        </div>
+      </li>
+    </ul>
+
+    <h3 class="sub">Talks &amp; posters</h3>
+    <ul class="talks">
+      <li><span class="when">Aug 2026</span><div><strong>Extending the Law of Intersegmental Coordination.</strong> Oral, IEEE BioRob 2026, Edmonton.</div></li>
+      <li><span class="when">Aug 2026</span><div><strong>ISC3d and Elevation Space Moments.</strong> Spotlight talk, workshop “Bridging Human Locomotion Neuromechanics and Assistive Robotics,” BioRob 2026. <span class="tag">Best Spotlight Talk</span></div></li>
+      <li><span class="when">Aug 2026</span><div><strong>Toward Biomimetic Powered Prosthetic Control via an Extended Law of Intersegmental Coordination.</strong> Workshop “Advanced Human-Machine Interfaces and Control Strategies for Next Generation Wearable Robots,” BioRob 2026.</div></li>
+      <li><span class="when">Jul 2026</span><div><strong>ISC3d: A Toolbox for Extended Intersegmental Coordination Analysis.</strong> Poster, World Congress of Biomechanics 2026, Vancouver. Also a Three Minute Thesis (3MT) competitor.</div></li>
+      <li><span class="when">Apr 2025</span><div><strong>Altered Kinematic Coordination in Above-Knee Amputees: A Key to Improving Control of Powered Prostheses.</strong> Poster, Technion Mechanical Engineering. <a href="assets/files/poster-altered-kinematics-2025.pdf">PDF</a></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ GO2 LAB ============ -->
+<section class="block" id="robots">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Legged robots &amp; teaching</h2>
+      <span class="muted">Advanced Robotics Lab · Technion ME</span>
+    </div>
+    <div class="grid">
+      <article class="card feature">
+        <div class="media" style="background:#2c4a6e"><img src="assets/img/projects/go2-mujoco.jpg" width="788" height="572" loading="lazy" alt="The Unitree Go2 standing in the MuJoCo physics simulator, with a panel of its 12 joint angles"></div>
+        <div class="body">
+          <span class="meta">New lab · Advanced Robotics Lab, Technion ME</span>
+          <h3><a href="https://github.com/eladsimantov/go2-robotics-lab">Teach a robot dog to shake hands</a></h3>
+          <p>
+            I designed and built a new lab experiment on the Unitree Go2 EDU quadruped. Students recreate the robot's
+            built-in “shake hands” trick from scratch by commanding all <strong>12 joints at the low level</strong>.
+            On the way they learn how Unitree's high-level sport API and the low-level motor commands fit together.
+          </p>
+          <div class="eq">τ = τ<sub>ff</sub> + k<sub>p</sub>(q<sub>des</sub> − q) + k<sub>d</sub>(q̇<sub>des</sub> − q̇)</div>
+          <ul class="phases" aria-label="Motion phases">
+            <li>Stand up</li><li>Lean back</li><li class="k">Lift paw</li><li class="k">Wave</li><li>Lower paw</li><li>Lean forward</li><li>Lie down</li>
+          </ul>
+          <p>
+            The lean-back pose comes from inverse kinematics under a center-of-mass balance condition, so the robot can stand
+            on three legs. The feedback gains are scheduled per joint and per phase, and foot-contact sensors gate the
+            transitions. Every controller runs first in <strong>MuJoCo</strong>, which uses the same DDS and SDK interface as the robot.
+            Then it goes onto the real robot, and students compare the sim and real recordings.
+          </p>
+          <div class="foot"><span class="stack">Python</span><span class="stack">unitree_sdk2</span><span class="stack">MuJoCo</span><span class="stack">CycloneDDS</span><span class="stack">Gain scheduling</span><span class="stack">Sim-to-real</span></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="media code" aria-hidden="true">
+<pre style="margin:0;white-space:pre-wrap"><span class="c"># gesture → command</span>
+<span class="s">👍</span>  thumbs up   → Stand Up
+<span class="s">👎</span>  thumbs down → Lie Down
+<span class="s">✌️</span>  peace sign  → Handstand
+<span class="s">☝️</span>  pointing up → Rotate
+<span class="s">✊</span>  fist        → Sit
+<span class="s">✋</span>  open palm   → Say Hi</pre>
+        </div>
+        <div class="body">
+          <span class="meta">Museum exhibit · MadaTech × Technion</span>
+          <h3><a href="https://github.com/eladsimantov/go2-gesture-control">Gesture control for the Go2</a></h3>
+          <p>A real-time exhibit for MadaTech, Israel's National Museum of Science. A camera detects hand gestures
+             (MediaPipe) and a Raspberry Pi sends high-level commands to the Go2 over the network. I led the project and integrated the Unitree SDK on the Pi.</p>
+          <div class="foot"><span class="stack">MediaPipe</span><span class="stack">OpenCV</span><span class="stack">Raspberry Pi</span><span class="stack">unitree_sdk2</span></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="media"><img src="assets/img/projects/gait-state-diagram.jpg" width="700" height="671" loading="lazy" alt="Two-state stance/swing state machine for gait event detection"></div>
+        <div class="body">
+          <span class="meta">Wearable robotics</span>
+          <h3><a href="https://github.com/eladsimantov/Wearable-Robotics">sEMG-controlled bionic hand &amp; real-time gait events</a></h3>
+          <p>A 3D-printed InMoov hand with fingertip force sensing, and a three-channel sEMG grasp classifier (LDA) with a grasp-switching state machine. Also heel-strike and toe-off detection from one ankle IMU, using a complementary filter.</p>
+          <div class="foot"><span class="stack">Teensy C++</span><span class="stack">sEMG</span><span class="stack">IMU</span><span class="stack">LDA</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section class="block" id="projects">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Projects &amp; coursework</h2>
+      <a class="muted" href="https://github.com/eladsimantov?tab=repositories">All repositories →</a>
+    </div>
+    <div class="courses">
+      <div class="course">
+        <h3><a href="https://github.com/eladsimantov/Robust-Control">Robust control of a powered prosthetic leg</a><span class="num">Robust Control</span></h3>
+        <p>Euler–Lagrange model of a leg inspired by the Open Source Leg, with parametric and dynamic uncertainty. Compares H∞, mixed-sensitivity, H₂ and LQG designs, then μ-analysis and D–K iteration μ-synthesis.</p>
+        <div class="foot"><span class="stack">MATLAB</span><span class="stack">Robust Control Toolbox</span><span class="stack">CVX / LMIs</span></div>
+      </div>
+      <div class="course">
+        <h3><a href="https://github.com/eladsimantov/Applied-ML-For-Engineers">Physics-informed neural networks</a><span class="num">Applied ML</span></h3>
+        <p>PINNs that solve the membrane wave-equation PDE.</p>
+        <div class="foot"><span class="stack">Python</span><span class="stack">PyTorch</span><span class="stack">PINNs</span></div>
+      </div>
+      <div class="course">
+        <h3><a href="https://github.com/BeNavon/LBIS_project">IMU-only gait-phase estimation</a><span class="num">Learning-Based Inertial Sensing</span></h3>
+        <p>A CNN that estimates gait phase offline from IMU measurements only. <a href="https://github.com/eladsimantov/Learning-Based-Inertial-Sensing">Homework</a> covers smartphone IMU calibration with the six-position method.</p>
+        <div class="foot"><span class="stack">PyTorch</span><span class="stack">CNN</span><span class="stack">IMUs</span></div>
+      </div>
+      <div class="course">
+        <h3><a href="https://github.com/eladsimantov/Rehabilitation-Biomechanics">Gait analysis from mocap, sEMG &amp; GRF</a><span class="num">Rehab. Biomechanics</span></h3>
+        <p>Motion capture, surface EMG and force-plate data from a walking experiment, analysed across speeds and footwear.</p>
+        <div class="foot"><span class="stack">MATLAB</span><span class="stack">Signal processing</span></div>
+      </div>
+      <div class="course">
+        <h3><a href="https://github.com/eladsimantov/KDCR">Serial &amp; parallel robot control</a><span class="num">KDCR</span></h3>
+        <p>Forward and inverse kinematics, singularities, and trajectory planning with several velocity profiles. Compares inverse-dynamics PD, gravity-compensated PD, PID and min-max control under uncertainty.</p>
+        <div class="foot"><span class="stack">MATLAB</span><span class="stack">ode45</span><span class="stack">Robust control</span></div>
+      </div>
+      <div class="course">
+        <h3><a href="https://github.com/eladsimantov/Robot-Navigation">Bed-mover motion planning</a><span class="num">Robot Navigation</span></h3>
+        <p>C-space construction for a 2D robot among obstacles, then path planning with BFS, DFS and A*.</p>
+        <div class="foot"><span class="stack">MATLAB</span><span class="stack">A*</span><span class="stack">C-space</span></div>
+      </div>
+      <div class="course">
+        <h3><a href="https://github.com/eladsimantov/anthropometric-model">Anthropometric model</a><span class="num">Research tool</span></h3>
+        <p>A MATLAB class for Winter's anthropometric tables. It gives segment lengths, masses, centres of mass and inertias from height and body mass.</p>
+        <div class="foot"><span class="stack">MATLAB</span><span class="stack">Biomechanics</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section class="block" id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <ul class="xp">
+      <li>
+        <strong>PhD Researcher, Mechanical Engineering</strong>
+        <span class="when">Current</span>
+        <span class="where">eNaBLe Lab · Technion – Israel Institute of Technology</span>
+        <p>Intersegmental coordination and control of powered lower-limb prostheses. Advisor: Dr.&nbsp;Nili&nbsp;E.&nbsp;Krausz.</p>
+      </li>
+      <li>
+        <strong>Lab Instructor, Advanced Robotics Lab</strong>
+        <span class="when">Current</span>
+        <span class="where">Faculty of Mechanical Engineering · Technion</span>
+        <p>Designed and built the new Unitree Go2 quadruped lab: low-level multi-joint control, MuJoCo simulation and sim-to-real deployment. I previously taught the gantry-robot motion control and system ID experiment.</p>
+      </li>
+      <li>
+        <strong>Energy Systems Modeling Engineer</strong>
+        <span class="when">3+ years, part time</span>
+        <span class="where"><a href="https://www.brightmerge.com/">Brightmerge</a></span>
+        <p>Energy-systems modeling, alongside my B.Sc.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="block contact" id="contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <p>I'm happy to talk about prosthesis control, gait biomechanics, legged robots, or working together.</p>
+    <div class="links">
+      <a class="btn primary" href="mailto:contact@elad.simplelogin.com"><svg><use href="#i-mail"/></svg>contact@elad.simplelogin.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/elad-siman-tov/"><svg><use href="#i-in"/></svg>LinkedIn</a>
+      <a class="btn" href="https://github.com/eladsimantov"><svg><use href="#i-gh"/></svg>GitHub</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Elad Siman Tov</span>
+    <span>Technion – Israel Institute of Technology, Haifa</span>
+  </div>
+</footer>
+
+<script>
+  // Highlight the nav link for the section in view.
+  const links = [...document.querySelectorAll('.nav a.l')];
+  const byId = Object.fromEntries(links.map(a => [a.getAttribute('href').slice(1), a]));
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        links.forEach(a => a.classList.remove('on'));
+        byId[e.target.id]?.classList.add('on');
+      }
+    });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  Object.keys(byId).forEach(id => { const s = document.getElementById(id); if (s) io.observe(s); });
+</script>
+</body>
+</html>
