@@ -8,7 +8,7 @@ Plain static HTML + CSS. No build step: `.nojekyll` tells GitHub Pages to serve 
 ## Layout
 | Path | What |
 |---|---|
-| `index.html` | Home page: hero, news, research, publications, Go2 lab, projects, experience, contact |
+| `index.html` | Home page: hero, news, research, publications, robots & teaching, projects, experience, contact |
 | `news/*.html` | News posts (copy an existing one as a template) |
 | `assets/css/site.css` | All styling (light + dark mode) |
 | `assets/img/` | Portrait, favicon, figures (`news/`, `research/`, `projects/`) |

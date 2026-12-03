@@ -54,7 +54,7 @@
       <li><a class="l" href="#news">News</a></li>
       <li><a class="l" href="#research">Research</a></li>
       <li><a class="l" href="#publications">Publications</a></li>
-      <li><a class="l" href="#robots">Go2 Lab</a></li>
+      <li><a class="l" href="#robots">Robots</a></li>
       <li><a class="l" href="#projects">Projects</a></li>
       <li><a class="l" href="#experience">Experience</a></li>
       <li><a class="l" href="#contact">Contact</a></li>
@@ -76,7 +76,6 @@
         <a href="https://enabletechnion.com/">Neurorobotics and Bionic Limbs Lab (eNaBLe)</a> at the Technion.
         My work brings together robotics, control theory and human motor control. I build on the
         <em>law of intersegmental coordination</em> to design better controllers for powered lower-limb prostheses.
-        I'm also building the Technion's new quadruped-control teaching lab on the Unitree&nbsp;Go2.
       </p>
       <div class="links">
         <a class="btn primary" href="mailto:contact@elad.simplelogin.com"><svg><use href="#i-mail"/></svg>Email</a>
@@ -104,7 +103,7 @@
       </li>
       <li>
         <time datetime="2026-11">Nov 2026</time>
-        <div>Launching a new <a href="#robots">quadruped-control lab on the Unitree Go2 EDU</a> for the Advanced Robotics Lab course. Students write low-level joint controllers that make the robot shake hands, check them in MuJoCo, and then deploy them on the real robot.</div>
+        <div>Developed a <a href="#robots">Unitree Go2 “shake hands” experiment</a> for the Advanced Robotics Lab course. Students write low-level joint controllers, test them in MuJoCo, and then run them on the robot.</div>
       </li>
       <li>
         <time datetime="2026-08">Aug 2026</time>
@@ -240,7 +239,7 @@
   </div>
 </section>
 
-<!-- ============ GO2 LAB ============ -->
+<!-- ============ ROBOTS & TEACHING ============ -->
 <section class="block" id="robots">
   <div class="wrap">
     <div class="section-head">
@@ -248,27 +247,18 @@
       <span class="muted">Advanced Robotics Lab · Technion ME</span>
     </div>
     <div class="grid">
-      <article class="card feature">
+      <article class="card">
         <div class="media" style="background:#2c4a6e"><img src="assets/img/projects/go2-mujoco.jpg" width="788" height="572" loading="lazy" alt="The Unitree Go2 standing in the MuJoCo physics simulator, with a panel of its 12 joint angles"></div>
         <div class="body">
-          <span class="meta">New lab · Advanced Robotics Lab, Technion ME</span>
+          <span class="meta">Lab experiment · Advanced Robotics Lab</span>
           <h3><a href="https://github.com/eladsimantov/go2-robotics-lab">Teach a robot dog to shake hands</a></h3>
-          <p>
-            I designed and built a new lab experiment on the Unitree Go2 EDU quadruped. Students recreate the robot's
-            built-in “shake hands” trick from scratch by commanding all <strong>12 joints at the low level</strong>.
-            On the way they learn how Unitree's high-level sport API and the low-level motor commands fit together.
-          </p>
-          <div class="eq">τ = τ<sub>ff</sub> + k<sub>p</sub>(q<sub>des</sub> − q) + k<sub>d</sub>(q̇<sub>des</sub> − q̇)</div>
+          <p>An experiment I developed for the course. Students recreate the Unitree Go2's “shake hands” trick by commanding
+             all 12 joints at the low level, with gain scheduling and a balance condition for standing on three legs.
+             They test in MuJoCo first, then run it on the robot.</p>
           <ul class="phases" aria-label="Motion phases">
-            <li>Stand up</li><li>Lean back</li><li class="k">Lift paw</li><li class="k">Wave</li><li>Lower paw</li><li>Lean forward</li><li>Lie down</li>
+            <li>Lean back</li><li class="k">Lift paw</li><li class="k">Wave</li><li>Lower</li>
           </ul>
-          <p>
-            The lean-back pose comes from inverse kinematics under a center-of-mass balance condition, so the robot can stand
-            on three legs. The feedback gains are scheduled per joint and per phase, and foot-contact sensors gate the
-            transitions. Every controller runs first in <strong>MuJoCo</strong>, which uses the same DDS and SDK interface as the robot.
-            Then it goes onto the real robot, and students compare the sim and real recordings.
-          </p>
-          <div class="foot"><span class="stack">Python</span><span class="stack">unitree_sdk2</span><span class="stack">MuJoCo</span><span class="stack">CycloneDDS</span><span class="stack">Gain scheduling</span><span class="stack">Sim-to-real</span></div>
+          <div class="foot"><span class="stack">Python</span><span class="stack">unitree_sdk2</span><span class="stack">MuJoCo</span><span class="stack">Sim-to-real</span></div>
         </div>
       </article>
 
@@ -366,7 +356,7 @@
         <strong>Lab Instructor, Advanced Robotics Lab</strong>
         <span class="when">Current</span>
         <span class="where">Faculty of Mechanical Engineering · Technion</span>
-        <p>Designed and built the new Unitree Go2 quadruped lab: low-level multi-joint control, MuJoCo simulation and sim-to-real deployment. I previously taught the gantry-robot motion control and system ID experiment.</p>
+        <p>I teach lab experiments in the course, including the gantry-robot motion control and system ID experiment. I also developed a Unitree Go2 quadruped experiment: low-level multi-joint control, MuJoCo simulation and deployment on the robot.</p>
       </li>
       <li>
         <strong>Energy Systems Modeling Engineer</strong>
